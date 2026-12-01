@@ -3,7 +3,7 @@
 A lightweight web-based work journal application built with **Firebase Hosting** and **Firestore**.  
 It helps track work activities with weather context, quick location selection, and secure access via Google Sign-In.
 
----
+----
 
 ## Features
 
@@ -32,14 +32,14 @@ It helps track work activities with weather context, quick location selection, a
   - **Google Sign-In** for access  
   - Firestore security rules prevent unauthorized **read/write**  
 
----
+----
 
 ## App Structure
 
 - **Work Journal Page** → Create, view, filter, and export work entries  
 - **Location List Page** → Manage addresses for faster entry creation  
 
----
+----
 
 ## Tech Stack
 
@@ -50,7 +50,7 @@ It helps track work activities with weather context, quick location selection, a
 - **Automation** → [GitHub Actions](https://docs.github.com/en/actions) for scheduled weather fetch  
 - **PDF Export** → [pdfmake](https://pdfmake.github.io/docs/)  
 
----
+----
 
 ## Authentication & Security
 
