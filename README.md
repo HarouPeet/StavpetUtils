@@ -1,5 +1,5 @@
 # Work Journal App
-
+ 
 A lightweight web-based work journal application built with **Firebase Hosting** and **Firestore**.  
 It helps track work activities with weather context, quick location selection, and secure access via Google Sign-In.
 
